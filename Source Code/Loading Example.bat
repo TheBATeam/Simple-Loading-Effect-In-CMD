@@ -1,6 +1,6 @@
 @Echo off
 
-Title Loading Effect without CLS- Demo - www.thebateam.org
+Title Loading Effect without CLS- Demo - https://batch-man.com
 Color 0a
 Mode 80,25
 
